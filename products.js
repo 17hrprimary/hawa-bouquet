@@ -817,6 +817,102 @@ const PROMO_NATARU = [
     deskripsi: "Parcel Natal & Tahun Baru dalam keranjang anyaman dengan pita hijau-merah dan selempang \"Selamat Natal & Tahun Baru\", berisi cokelat, cookies, dan sirup.",
     isi: ["Astor cokelat", "Good Time cookies", "Roll wafer", "Biskuit stik", "Sirup", "Keranjang anyaman + selempang \"Selamat Natal & Tahun Baru\""],
     foto: "assets/nataru/nataru-04.jpg"
+  },
+  {
+    id: "nataru-05",
+    kode: "N05",
+    nama: "Parcel Natal Gulaku & Amago",
+    kategori: "Parcel Natal",
+    harga: "",
+    estimasi: "tergantung tingkat kesulitan, detail dibahas dengan admin",
+    ukuran: "Ukuran: xx cm",
+    deskripsi: "Parcel Natal & Tahun Baru dalam wadah putih bertema Merry Christmas & Happy New Year, berisi gula, minyak, teh, dan mi, dengan pita tartan dan kartu Selamat Natal & Tahun Baru.",
+    isi: ["Gula Gulaku Premium", "Minyak goreng Amago", "Teh celup", "Mi Sedaap Tasty", "Wadah \"Merry Christmas & Happy New Year\" + pita tartan + kartu \"Selamat Natal & Tahun Baru\""],
+    foto: "assets/nataru/nataru-05.jpg"
+  },
+  {
+    id: "nataru-06",
+    kode: "N06",
+    nama: "Parcel Natal Gulaku & Wafer Roll",
+    kategori: "Parcel Natal",
+    harga: "",
+    estimasi: "tergantung tingkat kesulitan, detail dibahas dengan admin",
+    ukuran: "Ukuran: xx cm",
+    deskripsi: "Parcel Natal & Tahun Baru berisi gula Gulaku, minyak Amago, teh celup, dan wafer roll cokelat, dengan pita tartan dan kartu Selamat Natal & Tahun Baru.",
+    isi: ["Gula Gulaku Premium", "Minyak goreng Amago", "Teh celup", "Wafer roll cokelat", "Keranjang + selempang \"Selamat Natal & Tahun Baru\""],
+    foto: "assets/nataru/nataru-06.jpg"
+  },
+  {
+    id: "nataru-07",
+    kode: "N07",
+    nama: "Parcel Natal Gulaku & Tasty",
+    kategori: "Parcel Natal",
+    harga: "",
+    estimasi: "tergantung tingkat kesulitan, detail dibahas dengan admin",
+    ukuran: "Ukuran: xx cm",
+    deskripsi: "Parcel Natal & Tahun Baru berisi gula Gulaku, minyak Amago, teh celup, biskuit stroberi, dan mi Sedaap Tasty, dengan pita tartan dan kartu Selamat Natal & Tahun Baru.",
+    isi: ["Gula Gulaku Premium", "Minyak goreng Amago", "Teh celup", "Biskitop Strawberry", "Mi Sedaap Tasty", "Keranjang + selempang \"Selamat Natal & Tahun Baru\""],
+    foto: "assets/nataru/nataru-07.jpg"
+  },
+  {
+    id: "nataru-08",
+    kode: "N08",
+    nama: "Parcel Natal Nabati Bites",
+    kategori: "Parcel Natal",
+    harga: "",
+    estimasi: "tergantung tingkat kesulitan, detail dibahas dengan admin",
+    ukuran: "Ukuran: xx cm",
+    deskripsi: "Parcel Natal & Tahun Baru dalam kaleng Nabati Bites, berisi teh celup Sosro, mi Sedaap Tasty, Zyluc Stick, dan minuman teh original, dengan pita emas dan selempang Selamat Natal & Tahun Baru.",
+    isi: ["Kaleng Nabati Bites", "Teh Celup Sosro", "Mi Sedaap Tasty", "Zyluc Stick cokelat", "Minuman teh original 1000 ml", "Pita emas + selempang \"Selamat Natal & Tahun Baru\""],
+    foto: "assets/nataru/nataru-08.jpg"
+  },
+  {
+    id: "nataru-09",
+    kode: "N09",
+    nama: "Parcel Natal Zyluc & Piring Mandala",
+    kategori: "Parcel Natal",
+    harga: "",
+    estimasi: "tergantung tingkat kesulitan, detail dibahas dengan admin",
+    ukuran: "Ukuran: xx cm",
+    deskripsi: "Parcel Natal & Tahun Baru dalam keranjang cokelat berisi Zyluc Stick, kaleng wafer Tango, piring mandala, dan mi instan, dengan pita emas dan selempang Selamat Natal & Tahun Baru.",
+    isi: ["Zyluc Stick cokelat", "Kaleng wafer Tango", "Piring mandala", "Kotak mi instan", "Minuman teh original 1000 ml", "Keranjang cokelat + selempang \"Selamat Natal & Tahun Baru\""],
+    foto: "assets/nataru/nataru-09.jpg"
+  },
+  {
+    id: "nataru-10",
+    kode: "N10",
+    nama: "Parcel Natal Good Time & Marjan",
+    kategori: "Parcel Natal",
+    harga: "",
+    estimasi: "tergantung tingkat kesulitan, detail dibahas dengan admin",
+    ukuran: "Ukuran: xx cm",
+    deskripsi: "Parcel Natal & Tahun Baru dalam keranjang cokelat berisi Good Time Mini, Zyluc Stick, Biskitop Coconut Game, sirup Marjan Coco Pandan, dan dua piring mandala, dengan selempang Selamat Natal & Tahun Baru.",
+    isi: ["Good Time Mini Double Choc (2 kotak)", "Zyluc Stick cokelat (2 kotak)", "Biskitop Coconut Game", "Sirup Marjan Coco Pandan", "Piring mandala (2)", "Keranjang cokelat + selempang \"Selamat Natal & Tahun Baru\""],
+    foto: "assets/nataru/nataru-10.jpg"
+  },
+  {
+    id: "nataru-11",
+    kode: "N11",
+    nama: "Parcel Natal Bear Cookies Cokelat",
+    kategori: "Parcel Natal",
+    harga: "",
+    estimasi: "tergantung tingkat kesulitan, detail dibahas dengan admin",
+    ukuran: "Ukuran: xx cm",
+    deskripsi: "Parcel Natal & Tahun Baru dalam keranjang cokelat berisi Bear Cookies Chocolate Cream, Zyluc Stick, kaleng wafer Tango, piring mandala, dan mi instan, dengan pita emas dan selempang Selamat Natal & Tahun Baru.",
+    isi: ["Bear Cookies Chocolate Cream", "Zyluc Stick cokelat", "Kaleng wafer Tango", "Piring mandala", "Kotak mi instan", "Minuman teh original 1000 ml", "Keranjang cokelat + selempang \"Selamat Natal & Tahun Baru\""],
+    foto: "assets/nataru/nataru-11.jpg"
+  },
+  {
+    id: "nataru-12",
+    kode: "N12",
+    nama: "Parcel Natal Bear Cookies Stroberi",
+    kategori: "Parcel Natal",
+    harga: "",
+    estimasi: "tergantung tingkat kesulitan, detail dibahas dengan admin",
+    ukuran: "Ukuran: xx cm",
+    deskripsi: "Parcel Natal & Tahun Baru dalam keranjang emas berisi Bear Cookies Strawberry, Egg Rolls, Biskitop Strawberry, sirup Marjan Coco Pandan, kaleng Tango, dan Zyluc Stick, dengan selempang Selamat Natal & Tahun Baru.",
+    isi: ["Bear Cookies Strawberry", "ABC Egg Rolls", "Biskitop Strawberry", "Sirup Marjan Coco Pandan", "Kaleng Tango", "Zyluc Stick cokelat (2 kotak)", "Mangkuk bunga (2)", "Keranjang emas + selempang \"Selamat Natal & Tahun Baru\""],
+    foto: "assets/nataru/nataru-12.jpg"
   }
 ];
 
