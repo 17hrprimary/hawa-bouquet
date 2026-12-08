@@ -516,6 +516,138 @@ const PRODUCTS = [
     deskripsi: "Bucket snack aneka biskuit dan cokelat batang (Oreo, Beng-Beng, Nabati, Kelpa, Ardent) tersusun menjulang, kartu \"Happy Graduation\", taburan gypsophila hitam, dan wrapping hitam bergaris gold dengan pita emas.",
     isi: ["Biskuit Oreo", "Wafer Nabati", "Aneka snack & cokelat batang", "Kartu \"Happy Graduation\"", "Taburan gypsophila hitam", "Wrapping hitam garis gold + pita emas"],
     foto: "assets/products/54.jpg"
+  },
+  {
+    id: "55",
+    nama: "Bucket Snack Silverqueen Peach Bunga Lily",
+    kategori: "Bucket Snack",
+    harga: "",
+    estimasi: "tergantung tingkat kesulitan, detail dibahas dengan admin",
+    ukuran: "Ukuran: xx cm",
+    deskripsi: "Bucket snack cokelat Silverqueen tersusun menjulang, bunga lily ungu, mawar pink salem, bunga kecil pink, dan hiasan kupu-kupu, dalam wrapping peach berlapis dengan pita satin merah.",
+    isi: ["Cokelat Silverqueen", "Bunga lily ungu", "Mawar pink salem & bunga kecil pink", "Hiasan kupu-kupu", "Wrapping peach berlapis + pita satin merah"],
+    foto: "assets/products/55.jpg"
+  },
+  {
+    id: "56",
+    nama: "Bucket Uang Kipas Hitam Happy Birthday",
+    kategori: "Bucket Uang",
+    harga: "",
+    estimasi: "tergantung tingkat kesulitan, detail dibahas dengan admin",
+    ukuran: "Ukuran: xx cm",
+    deskripsi: "Bucket uang dengan lembaran uang 50 ribuan tersusun seperti kipas, kartu \"Happy Birthday\", rangkaian mawar peach dan bunga putih, dalam wrapping hitam bergaris abu dengan pita krem.",
+    isi: ["Uang kertas (jumlah & nominal dibahas dengan admin)", "Kartu \"Happy Birthday\"", "Mawar peach & bunga putih", "Wrapping hitam garis abu + pita krem"],
+    foto: "assets/products/56.jpg"
+  },
+  {
+    id: "57",
+    nama: "Bucket Uang Wisuda Hijau Sage",
+    kategori: "Bucket Uang",
+    harga: "",
+    estimasi: "tergantung tingkat kesulitan, detail dibahas dengan admin",
+    ukuran: "Ukuran: xx cm",
+    deskripsi: "Bucket uang wisuda dengan lipatan uang kertas hijau, kartu \"Happy Graduation\", bunga putih dan kuning, dalam wrapping putih-abu berlapis dengan pita hijau sage.",
+    isi: ["Uang kertas (jumlah & nominal dibahas dengan admin)", "Kartu \"Happy Graduation\"", "Bunga putih & kuning", "Wrapping putih-abu berlapis + pita hijau sage"],
+    foto: "assets/products/57.jpg"
+  },
+  {
+    id: "58",
+    nama: "Bucket Snack Tango Emoji Nabati Putih",
+    kategori: "Bucket Snack",
+    harga: "",
+    estimasi: "tergantung tingkat kesulitan, detail dibahas dengan admin",
+    ukuran: "Ukuran: xx cm",
+    deskripsi: "Bucket snack aneka biskuit dan wafer (Tango Emoji, Nabati, Time Break, Roma), bunga kecil merah dan kuning, dalam wrapping putih bergaris cokelat dengan pita merah.",
+    isi: ["Wafer Tango Emoji", "Biskuit Nabati", "Biskuit Time Break & Roma", "Bunga kecil merah & kuning", "Wrapping putih garis cokelat + pita merah"],
+    foto: "assets/products/58.jpg"
+  },
+  {
+    id: "59",
+    nama: "Bucket Snack Biru Oreo Beng-Beng",
+    kategori: "Bucket Snack",
+    harga: "",
+    estimasi: "tergantung tingkat kesulitan, detail dibahas dengan admin",
+    ukuran: "Ukuran: xx cm",
+    deskripsi: "Bucket snack aneka cokelat dan biskuit (Oreo, Silverqueen, Beng-Beng, Tango, KitKat), kartu \"Happy Birthday to You\", mawar biru, dalam wrapping biru muda dengan pita merah.",
+    isi: ["Biskuit Oreo", "Cokelat Silverqueen & Beng-Beng", "Tango & KitKat", "Kartu \"Happy Birthday to You\"", "Mawar biru", "Wrapping biru muda + pita merah"],
+    foto: "assets/products/59.jpg"
+  },
+  {
+    id: "60",
+    nama: "Bucket Uang Mawar Biru Glitter Tampak Atas",
+    kategori: "Bucket Uang",
+    harga: "",
+    estimasi: "tergantung tingkat kesulitan, detail dibahas dengan admin",
+    ukuran: "Ukuran: xx cm",
+    deskripsi: "Bucket uang bulat tampak dari atas dengan mawar biru di tengah, lipatan uang kertas membentuk kelopak biru, taburan glitter biru, dan wrapping putih berlapis.",
+    isi: ["Uang kertas (jumlah & nominal dibahas dengan admin)", "Mawar biru", "Taburan glitter biru", "Wrapping putih berlapis"],
+    foto: "assets/products/60.jpg"
+  },
+  {
+    id: "61",
+    nama: "Bucket Pulpen & Cokelat Hari Guru Pink",
+    kategori: "Parcel / Hampers",
+    harga: "",
+    estimasi: "tergantung tingkat kesulitan, detail dibahas dengan admin",
+    ukuran: "Ukuran: xx cm",
+    deskripsi: "Bucket hadiah Hari Guru (25 November) berisi pulpen ungu dan cokelat Nabati Almonds, topper karakter guru berhijab, bunga daisy pink, dan kartu \"Happy Teacher's Day\" dalam wrapping pink bergaris dengan pita pink.",
+    isi: ["Pulpen ungu", "Cokelat Nabati Almonds with Milk Chocolate", "Topper karakter guru berhijab", "Bunga daisy pink", "Kartu \"Happy Teacher's Day\"", "Wrapping pink bergaris + pita pink"],
+    foto: "assets/products/61.jpg"
+  },
+  {
+    id: "62",
+    nama: "Bucket Uang Gulung & Nabati Hari Guru",
+    kategori: "Bucket Uang",
+    harga: "",
+    estimasi: "tergantung tingkat kesulitan, detail dibahas dengan admin",
+    ukuran: "Ukuran: xx cm",
+    deskripsi: "Bucket hadiah Hari Guru (25 November) berisi dua gulungan uang 20 ribuan, cokelat Nabati Almonds, topper karakter guru berhijab, bunga daisy pink, dan kartu \"Happy Teacher's Day\" dalam wrapping pink bergaris dengan pita pink.",
+    isi: ["Uang kertas gulung (jumlah & nominal dibahas dengan admin)", "Cokelat Nabati Almonds with Milk Chocolate", "Topper karakter guru berhijab", "Bunga daisy pink", "Kartu \"Happy Teacher's Day\"", "Wrapping pink bergaris + pita pink"],
+    foto: "assets/products/62.jpg"
+  },
+  {
+    id: "63",
+    nama: "Kado Hijab Bunga Abu Hari Guru",
+    kategori: "Parcel / Hampers",
+    harga: "",
+    estimasi: "tergantung tingkat kesulitan, detail dibahas dengan admin",
+    ukuran: "Ukuran: xx cm",
+    deskripsi: "Kado Hari Guru (25 November) berupa hijab abu-abu yang dibentuk seperti bunga dengan gulungan mawar di tengah, dalam kotak bening berhias pita pink dan fuchsia serta stiker daun hijau.",
+    isi: ["Hijab abu-abu dibentuk bunga", "Kotak bening", "Pita pink & fuchsia", "Stiker daun hijau"],
+    foto: "assets/products/63.jpg"
+  },
+  {
+    id: "64",
+    nama: "Bucket Tumbler Hari Guru Lilac",
+    kategori: "Parcel / Hampers",
+    harga: "",
+    estimasi: "tergantung tingkat kesulitan, detail dibahas dengan admin",
+    ukuran: "Ukuran: xx cm",
+    deskripsi: "Bucket hadiah Hari Guru (25 November) dengan tumbler lilac, biskuit Pocky stroberi, bunga mawar dan daisy pink, topper karakter guru berhijab, dan kartu \"Terima Kasih Guruku\", dihias kain tile lilac serta pita pink dan fuchsia.",
+    isi: ["Tumbler lilac", "Pocky Strawberry", "Bunga mawar & daisy pink", "Topper karakter guru berhijab", "Kartu \"Terima Kasih Guruku\"", "Kain tile lilac + pita pink & fuchsia"],
+    foto: "assets/products/64.jpg"
+  },
+  {
+    id: "65",
+    nama: "Bucket Tas Cokelat Hari Guru Pink",
+    kategori: "Parcel / Hampers",
+    harga: "",
+    estimasi: "tergantung tingkat kesulitan, detail dibahas dengan admin",
+    ukuran: "Ukuran: xx cm",
+    deskripsi: "Bucket hadiah Hari Guru (25 November) berisi tas tangan cokelat, bunga pink dan lily, daun palem, topper karakter guru, dan kartu \"Selamat Hari Guru\" dalam wrapping pink muda bergaris dengan pita magenta.",
+    isi: ["Tas tangan cokelat", "Bunga artifisial pink", "Daun palem", "Topper karakter guru", "Kartu \"Selamat Hari Guru\"", "Wrapping pink muda bergaris + pita magenta"],
+    foto: "assets/products/65.jpg"
+  },
+  {
+    id: "66",
+    nama: "Bucket Hijab Mawar Dusty Pink Hari Guru",
+    kategori: "Parcel / Hampers",
+    harga: "",
+    estimasi: "tergantung tingkat kesulitan, detail dibahas dengan admin",
+    ukuran: "Ukuran: xx cm",
+    deskripsi: "Buket Hari Guru (25 November) tampak dari atas: hijab dusty pink dibentuk seperti bunga mawar di tengah, renda krem, daun hijau, dan topper karakter guru berhijab, dalam wrapping transparan bergaris cokelat.",
+    isi: ["Hijab dusty pink dibentuk bunga mawar", "Renda krem", "Daun hijau", "Topper karakter guru berhijab", "Wrapping transparan garis cokelat"],
+    foto: "assets/products/66.jpg"
   }
 ];
 
